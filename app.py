@@ -1,4 +1,5 @@
 from datetime import datetime
+import hmac
 import json
 import time
 import streamlit as st
@@ -10,7 +11,22 @@ from PIL import Image
 
 st.set_page_config(page_title="FSSAI Label Auditor", layout="centered")
 
-# 1. Load Gemini API key securely from Streamlit Cloud Secrets
+# 1. Invite Access Code Gate (protects your API quota during private beta)
+if not st.session_state.get("authenticated"):
+    st.title("FSSAI Food Label Auditor (Private Beta)")
+    st.write("Enter your pilot invite code to access the compliance auditor.")
+    entered_code = st.text_input("Invite Access Code", type="password")
+
+    if st.button("Unlock Auditor", type="primary"):
+        expected_code = str(st.secrets.get("APP_PASSCODE", ""))
+        if expected_code and hmac.compare_digest(entered_code, expected_code):
+            st.session_state["authenticated"] = True
+            st.rerun()
+        else:
+            st.error("Invalid invite code. Message us on LinkedIn for beta access.")
+    st.stop()
+
+# 2. Load Gemini API key securely from Streamlit Cloud Secrets
 try:
     API_KEY = st.secrets["GEMINI_API_KEY"]
 except Exception:
@@ -22,7 +38,7 @@ if not API_KEY:
 
 client = genai.Client(api_key=API_KEY)
 
-# 2. Load your 25-rule FSSAI JSON rulebook
+# 3. Load your 25-rule FSSAI JSON rulebook
 with open("fssai_rules.json", "r", encoding="utf-8") as file:
     ALL_RULES = json.load(file)
 
@@ -256,7 +272,7 @@ def verify_nutrition_math(data):
     return table_header + "\n".join(findings)
 
 
-# 3. Build the Web App UI with Two Tabs
+# 4. Build the Web App UI with Two Tabs
 st.title("FSSAI Food Label Auditor")
 
 if "saved_audit" not in st.session_state:
