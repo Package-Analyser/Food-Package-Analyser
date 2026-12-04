@@ -1,0 +1,227 @@
+[
+  {
+    "rule_id": "FSSAI_2020_NAME_01",
+    "category": "Product Identity",
+    "regulation_ref": "Labelling & Display Reg 5(1)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Critical",
+    "requirement": "The true nature of the food (generic or common name) must be clearly stated on the Front of Pack, not just a fancy brand or coined name."
+  },
+  {
+    "rule_id": "FSSAI_2020_ING_01",
+    "category": "Ingredients List",
+    "regulation_ref": "Labelling & Display Reg 5(2)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Critical",
+    "requirement": "Ingredients must appear under the title 'Ingredients' in descending order of weight or volume at the time of manufacture. Compound ingredients making up more than 5% of the food must list their sub-ingredients in brackets."
+  },
+  {
+    "rule_id": "FSSAI_2020_ADD_01",
+    "category": "Food Additives & INS Numbers",
+    "regulation_ref": "Labelling & Display Reg 5(2)(b)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "High",
+    "requirement": "Every food additive (preservatives, emulsifiers, colors, acidity regulators, stabilizers) must declare its functional class name alongside its specific name or International Numbering System (INS) number."
+  },
+  {
+    "rule_id": "FSSAI_2020_ALLERGEN_01",
+    "category": "Allergen Declaration",
+    "regulation_ref": "Labelling & Display Reg 5(2)(d)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Critical",
+    "requirement": "Major allergens (cereals containing gluten, crustaceans, eggs, fish, milk, peanuts, tree nuts, soybeans, and sulphites >= 10 mg/kg) must be declared separately in a bold or distinct 'Contains:' statement."
+  },
+  {
+    "rule_id": "FSSAI_2020_NUTRI_01",
+    "category": "Nutritional Information Table",
+    "regulation_ref": "Labelling & Display Reg 5(3)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Critical",
+    "requirement": "Nutrition panel must declare Energy (kcal), Protein, Carbohydrate, Total Sugars, Added Sugars, Total Fat, Saturated Fat, Trans Fat, and Sodium per 100g or 100ml and per serve."
+  },
+  {
+    "rule_id": "FSSAI_2020_RDA_01",
+    "category": "Per-Serve %RDA Calculation",
+    "regulation_ref": "Labelling & Display Reg 5(3)(b)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "High",
+    "requirement": "Percentage contribution to Recommended Dietary Allowance (%RDA) per serve must be shown for Energy, Total Fat, Saturated Fat, Trans Fat, Added Sugars, and Sodium based on a 2,000 kcal adult reference."
+  },
+  {
+    "rule_id": "FSSAI_2020_VEG_01",
+    "category": "Veg / Non-Veg Symbol",
+    "regulation_ref": "Labelling & Display Reg 5(4)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Critical",
+    "requirement": "A green filled circle inside a green square (vegetarian) or a brown filled triangle inside a brown square (non-vegetarian) must appear prominently on the Front of Pack."
+  },
+  {
+    "rule_id": "FSSAI_2020_LIC_01",
+    "category": "Manufacturer & 14-Digit FSSAI License",
+    "regulation_ref": "Labelling & Display Reg 5(5) & 5(6)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Critical",
+    "requirement": "Complete name and full street address of the manufacturer, packer, or brand owner must appear alongside the FSSAI logo and 14-digit license number."
+  },
+  {
+    "rule_id": "FSSAI_2020_NETQTY_01",
+    "category": "Net Quantity & Drained Weight",
+    "regulation_ref": "Labelling & Display Reg 5(7)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Critical",
+    "requirement": "Net weight or volume must be declared in standard metric units (g, kg, ml, L). Foods packed in a liquid medium must also declare drained weight."
+  },
+  {
+    "rule_id": "FSSAI_2020_DATE_01",
+    "category": "Batch Number & Date Markings",
+    "regulation_ref": "Labelling & Display Reg 5(8) & 5(9)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Critical",
+    "requirement": "Lot/Batch number, Date of Manufacture or Packaging, and 'Expiry Date' or 'Use By' date must be printed in clear DD/MM/YY or MMM/YYYY format."
+  },
+  {
+    "rule_id": "FSSAI_2020_STORAGE_01",
+    "category": "Storage & Usage Instructions",
+    "regulation_ref": "Labelling & Display Reg 5(10)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Medium",
+    "requirement": "Specific storage conditions (such as 'Store in a cool, dry place' or refrigeration temperature) and preparation/usage instructions must be stated where needed to ensure product safety."
+  },
+  {
+    "rule_id": "FSSAI_2020_ORIGIN_01",
+    "category": "Country of Origin (Imported Foods)",
+    "regulation_ref": "Labelling & Display Reg 5(11)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "High",
+    "requirement": "If the food product is imported or packed from imported bulk ingredients, Country of Origin and the Indian importer's name, address, and FSSAI license must be declared."
+  },
+  {
+    "rule_id": "FSSAI_2020_LOGO_01",
+    "category": "Fortified (+F) & Organic Logos",
+    "regulation_ref": "Labelling & Display Reg 5(12)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "High",
+    "requirement": "Fortified products must carry the '+F' logo, and any product claiming to be 'Organic' must display the Jaivik Bharat and FSSAI Organic logos along with valid certification details."
+  },
+  {
+    "rule_id": "FSSAI_2020_FONT_01",
+    "category": "Font Height by Pack Size (PDP Area)",
+    "regulation_ref": "Labelling & Display Reg 6(3)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "High",
+    "requirement": "Mandatory declarations must meet minimum letter/numeral height based on Principal Display Panel (PDP) area: at least 1 mm for PDP <= 100 sq. cm; 2 mm for > 100 to 500 sq. cm; 4 mm for > 500 to 2,500 sq. cm; and 6 mm for > 2,500 sq. cm. Flag if mandatory text looks disproportionately tiny relative to pack size."
+  },
+  {
+    "rule_id": "FSSAI_2020_FONT_02",
+    "category": "Font Proportions & Contrast",
+    "regulation_ref": "Labelling & Display Reg 6(1) & 6(4)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "High",
+    "requirement": "Letter width must be at least one-third of its height, and all mandatory text must appear in a clear, contrasting color against the background without obstruction by folds, seams, or glossy glare."
+  },
+  {
+    "rule_id": "FSSAI_2020_PDP_01",
+    "category": "Principal Display Panel Grouping",
+    "regulation_ref": "Labelling & Display Reg 4 & Reg 6",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "High",
+    "requirement": "Product name, net quantity, and veg/non-veg symbol must be grouped cleanly on the primary Front of Pack panel without visual clutter or misleading graphics."
+  },
+  {
+    "rule_id": "FSSAI_2018_CLAIM_01",
+    "category": "Prohibited Absolute & Medicinal Claims",
+    "regulation_ref": "Advertising & Claims Reg 4",
+    "status": "active",
+    "effective_from": "2018-11-19",
+    "severity": "Critical",
+    "requirement": "Unqualified absolute claims such as '100% Pure', '100% Natural', or 'Fresh' (on processed/packaged foods), as well as any claim implying the food prevents, treats, or cures a disease, are prohibited without prior FSSAI approval."
+  },
+  {
+    "rule_id": "FSSAI_2018_CLAIM_02",
+    "category": "Nutrition Claims Threshold Check",
+    "regulation_ref": "Advertising & Claims Reg 5 & Schedule I",
+    "status": "active",
+    "effective_from": "2018-11-19",
+    "severity": "High",
+    "requirement": "Cross-check front-of-pack nutrition claims ('High Protein', 'Low Fat', 'Sugar-Free', 'No Added Sugar', 'Rich in Fiber') against the nutrition table. For example, 'Sugar-Free' requires <= 0.5g total sugars per 100g/100ml, and 'No Added Sugar' requires a mandatory disclaimer if natural sugars are present."
+  },
+  {
+    "rule_id": "FSSAI_2018_CLAIM_03",
+    "category": "Health & Functional Claims Disclaimer",
+    "regulation_ref": "Advertising & Claims Reg 7 & 8",
+    "status": "active",
+    "effective_from": "2018-11-19",
+    "severity": "High",
+    "requirement": "Any functional or health-benefit claim (such as immunity, gut health, or energy boost) must tie directly to a recognized nutrient level in the table and avoid exaggerated therapeutic promises."
+  },
+  {
+    "rule_id": "FSSAI_2020_ECOM_01",
+    "category": "E-Commerce Pre-Purchase Disclosures",
+    "regulation_ref": "Labelling & Display Reg 10(1)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "High",
+    "requirement": "For labels intended for e-commerce platforms (Blinkit, Zepto, Amazon, D2C websites), all mandatory label declarations (except batch number and expiry date) must be clearly legible in the product listing images prior to purchase."
+  },
+  {
+    "rule_id": "FSSAI_2020_ECOM_02",
+    "category": "E-Commerce Shelf-Life Readiness",
+    "regulation_ref": "Labelling & Display Reg 10(2)",
+    "status": "active",
+    "effective_from": "2020-11-17",
+    "severity": "Medium",
+    "requirement": "E-commerce food listings must clearly state total shelf life (e.g., 'Best Before 9 Months from Manufacture') so platforms can verify the mandatory 30% or 45-day minimum remaining shelf life at delivery."
+  },
+  {
+    "rule_id": "FSSAI_2026_SMALLPACK_01",
+    "category": "2026 Amendment: Small Pack Logo Exemption",
+    "regulation_ref": "First Amendment Regulations, 2026",
+    "status": "upcoming_2027",
+    "effective_from": "2027-07-01",
+    "severity": "Advisory",
+    "requirement": "Effective July 1, 2027, retail packs with a surface area of 100 sq. cm or less are exempt from displaying the FSSAI logo on the individual pack provided the logo appears on the outer multi-unit retail package."
+  },
+  {
+    "rule_id": "FSSAI_2026_WARNING_01",
+    "category": "2026 Amendment: Updated Warning Wording",
+    "regulation_ref": "First Amendment Regulations, 2026",
+    "status": "upcoming_2027",
+    "effective_from": "2027-07-01",
+    "severity": "Advisory",
+    "requirement": "Effective July 1, 2027, statutory warning labels for artificial sweeteners and specific additives must use updated phrasing ('pregnant or lactating women' instead of 'pregnant and lactating mothers')."
+  },
+  {
+    "rule_id": "FSSAI_2026_NONRETAIL_01",
+    "category": "2026 Amendment: Non-Retail Container Rules",
+    "regulation_ref": "First Amendment Regulations, 2026",
+    "status": "upcoming_2027",
+    "effective_from": "2027-07-01",
+    "severity": "Advisory",
+    "requirement": "Effective July 1, 2027, non-retail or B2B bulk containers must clearly display product name, lot identification, manufacturer/packer name and FSSAI license, and 'Not for Retail Sale' marking unless specifically exempted."
+  },
+  {
+    "rule_id": "FSSAI_2026_HFSS_FOPL",
+    "category": "Upcoming Red-Hexagon Front-of-Pack Warning",
+    "regulation_ref": "Supreme Court FOPL Directive (Nov 2026)",
+    "status": "upcoming_2027",
+    "effective_from": "2027-07-01",
+    "severity": "High Risk",
+    "requirement": "Per the November 2026 Supreme Court directive on mandatory red hexagonal front-of-pack warning symbols for High Fat, Sugar, or Salt (HFSS) foods, evaluate total sugars, saturated fat, and sodium per 100g/100ml against likely high-nutrient thresholds and flag if the product faces high risk once final cutoffs are notified."
+  }
+]
