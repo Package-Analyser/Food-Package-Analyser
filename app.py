@@ -81,7 +81,6 @@ def render_pdf_table(pdf, table_rows):
 
     num_cols = len(table_rows[0])
 
-    # Normalize every row so column counts always match the header
     normalized_rows = []
     for row in table_rows:
         if len(row) > num_cols:
@@ -90,7 +89,6 @@ def render_pdf_table(pdf, table_rows):
             row = row + [""] * (num_cols - len(row))
         normalized_rows.append(row)
 
-    # Set proportional column widths (A4 printable width is ~190mm)
     if num_cols == 4:
         col_widths = (48, 36, 20, 86)  # Rule ID | Category | Status | Findings
     elif num_cols == 3:
@@ -118,8 +116,8 @@ def render_pdf_table(pdf, table_rows):
     pdf.ln(4)
 
 
-def create_pdf_report(audit_standard, math_markdown, audit_markdown):
-    """Builds a clean, formatted PDF report with real bordered tables."""
+def create_pdf_report(product_name, audit_standard, math_markdown, audit_markdown):
+    """Builds a clean, formatted PDF report with client SKU header and bordered tables."""
     pdf = FPDF()
     pdf.set_auto_page_break(auto=True, margin=15)
     pdf.add_page()
@@ -127,6 +125,11 @@ def create_pdf_report(audit_standard, math_markdown, audit_markdown):
     # Report Header
     pdf.set_font("Helvetica", "B", 16)
     pdf.cell(0, 10, "FSSAI Packaging & Nutrition Compliance Audit", new_x="LMARGIN", new_y="NEXT")
+
+    if product_name and product_name.strip():
+        pdf.set_font("Helvetica", "B", 11)
+        sku_line = sanitize_pdf_text(f"Brand / Product SKU: {product_name.strip()}")
+        pdf.cell(0, 7, sku_line, new_x="LMARGIN", new_y="NEXT")
 
     pdf.set_font("Helvetica", "", 10)
     generated_on = datetime.now().strftime("%d %b %Y, %I:%M %p")
@@ -284,6 +287,11 @@ tab1, tab2 = st.tabs(["1. Photo Label & Math Audit", "2. Manual %RDA Calculator"
 with tab1:
     st.write("Upload front and back photos of a packaged food label to check all FSSAI rules and verify nutrition table math.")
 
+    product_name = st.text_input(
+        "Brand & Product SKU Name (Optional — appears on the PDF report header):",
+        placeholder="e.g., SpiceCraft Roasted Masala Makhana (50g)"
+    )
+
     audit_mode = st.radio(
         "Select Regulatory Standard:",
         [
@@ -373,12 +381,15 @@ with tab1:
                     except Exception:
                         pass
 
-                pdf_bytes = create_pdf_report(audit_mode, math_md, audit_response.text)
+                pdf_bytes = create_pdf_report(product_name, audit_mode, math_md, audit_response.text)
+                safe_slug = "".join(c if c.isalnum() else "_" for c in product_name).strip("_")
+                file_prefix = f"FSSAI_Audit_{safe_slug}" if safe_slug else "FSSAI_Audit_Report"
+
                 st.session_state.saved_audit = {
                     "math_md": math_md,
                     "audit_md": audit_response.text,
                     "pdf_bytes": pdf_bytes,
-                    "filename": f"FSSAI_Audit_Report_{datetime.now().strftime('%Y%m%d_%H%M')}.pdf"
+                    "filename": f"{file_prefix}_{datetime.now().strftime('%Y%m%d_%H%M')}.pdf"
                 }
             else:
                 st.warning("AI servers are temporarily busy. Please wait 15 seconds and click Run again.")
